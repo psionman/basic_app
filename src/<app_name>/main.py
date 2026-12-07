@@ -22,8 +22,7 @@ PARSER_ARGS = (
 
 
 def main() -> None:
-
-    if PARSER_ARGS:
+    if PARSER_ARGS and len(sys.argv) > 1:
         args = ModuleCaller.create_parser(PARSER_ARGS)
         if args.module:
             ModuleCaller(args)
@@ -31,6 +30,7 @@ def main() -> None:
             print("No module specified")
             input("Press enter to continue...")
             sys.exit(1)
+    print("Quitting main() ... ")
 
 
 if __name__ == "__main__":

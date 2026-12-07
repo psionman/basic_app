@@ -9,7 +9,6 @@ from <app_name>.constants import CONFIG_PATH, USER_DATA_DIR
 # FIELDS for config, and to create tkinter variables in frm_config.py
 # e.g. self.data_directory is a tk.StringVar
 FIELDS = {
-    "data_directory": ConfigField(str, USER_DATA_DIR),
 }
 
 DEFAULT_CONFIG = {

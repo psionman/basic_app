@@ -1,6 +1,6 @@
 import re
 
-from <app_name>._version import __version__
+from <app_name> import __version__
 
 
 def test_version():
